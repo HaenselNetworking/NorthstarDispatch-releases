@@ -2,7 +2,7 @@
   "schema": "northstar.airframe/1",
   "id": "flightfx-c750",
   "version": 1,
-  "sha256": "66ce7225d68b2317347be0ab534d311281cba80f2ac4fe33aeb1f1636ec5b417",
+  "sha256": "8f026826b0abf8bd0714598861b45f91d7f2ffdb748de969a6e0c910cecfa065",
   "displayName": "FlightFX Cessna Citation X",
   "icaoType": "C750",
   "perfProfileId": "flightfx-c750",
@@ -97,9 +97,9 @@
     "note": "not yet researched"
   },
   "maxPax": {
-    "value": null,
-    "source": "user",
-    "note": "not yet researched"
+    "value": 8,
+    "source": "derived",
+    "note": "Cessna's published Citation X cabin: eight seats in the standard double club. The same figure as the C750 type book (charterProfile.ts). The add-on manual gives none."
   },
   "crewSeats": {
     "value": null,
@@ -112,9 +112,9 @@
     "note": "not yet researched"
   },
   "takeoffDistanceFt": {
-    "value": null,
-    "source": "user",
-    "note": "not yet researched"
+    "value": 5140,
+    "source": "derived",
+    "note": "Cessna's published Citation X takeoff field length at maximum weight, sea level, standard day. The same figure as the C750 type book (charterProfile.ts). The add-on manual gives none."
   },
   "landingDistanceFt": {
     "value": null,
